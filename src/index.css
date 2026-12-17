@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0a0a0a;
+}
+
+::selection {
+  background-color: #F2B705;
+  color: #0a0a0a;
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+  }
+
+  .eyebrow {
+    @apply flex items-center gap-2 text-xs sm:text-sm font-bold uppercase tracking-widest2 text-s2-yellow;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply h-px w-6 bg-s2-yellow;
+  }
+
+  .heading-xl {
+    @apply font-display uppercase leading-[0.95] tracking-tight text-4xl sm:text-6xl lg:text-7xl;
+  }
+
+  .heading-lg {
+    @apply font-display uppercase leading-[0.95] tracking-tight text-3xl sm:text-5xl;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 bg-s2-yellow px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-s2-black transition-all hover:bg-white active:scale-95 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 border border-white/30 bg-transparent px-6 py-3 text-sm font-extrabold uppercase tracking-wider text-white transition-all hover:border-s2-yellow hover:text-s2-yellow active:scale-95 disabled:cursor-not-allowed disabled:opacity-50;
+  }
+
+  .chip {
+    @apply border border-white/15 px-4 py-2 text-xs font-bold uppercase tracking-wider text-white/70 transition-colors hover:border-s2-yellow hover:text-s2-yellow;
+  }
+
+  .chip-active {
+    @apply border-s2-yellow bg-s2-yellow text-s2-black;
+  }
+
+  .field-label {
+    @apply mb-2 block text-xs font-bold uppercase tracking-widest2 text-white/50;
+  }
+
+  .field-input {
+    @apply w-full border border-white/15 bg-white/5 px-4 py-3 text-sm text-white placeholder-white/30 outline-none transition-colors focus:border-s2-yellow;
+  }
+}
